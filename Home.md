@@ -1,10 +1,10 @@
-# Faery House Sitters
+# Fairy House Sitters
 Documentación
 
 ## Resumen:
 Cuando la gente sale de viaje o tiene mucho trabajo y necesita alguien que cuide sus casas, riegue sus plantas y alimente a sus mascotas, Fairy House Sitters llega al rescate.
  
-## Objectivo:
+## Objetivo:
 El objetivo es conseguir completar las tareas de cada casa a tiempo para ganar dinero y propinas.
  
 ## Mechanics:
